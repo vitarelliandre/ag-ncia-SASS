@@ -1,0 +1,35 @@
+@use 'variaveis';
+@use 'mixins';
+@use 'base';
+@use 'layout';
+@use 'componentes';
+
+// Responsividade
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+    flex-direction: column;
+    background-color: variaveis.$roxo-principal;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 0.8rem;
+  }
+
+  #menu-toggle:checked + .header__menu-icon + .header__nav {
+    display: flex;
+  }
+
+  .header__menu-icon {
+    display: block;
+  }
+
+  .home {
+    height: 70vh;
+  }
+
+  .home__overlay {
+    padding: 1.5rem;
+  }
+}

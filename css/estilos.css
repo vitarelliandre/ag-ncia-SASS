@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2a262c;
+  line-height: 1.6;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5vw;
+  background-color: #643c7f;
+  color: #fff;
+}
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.header__nav {
+  display: flex;
+  gap: 2rem;
+}
+.header__nav-link {
+  color: #fff;
+  text-decoration: none;
+}
+.header__toggle {
+  display: none;
+}
+.header__menu-icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.home {
+  height: 80vh;
+  background-image: url("../sass/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home__overlay {
+  background-color: #643c7f;
+  color: #fff;
+  padding: 2rem 3rem;
+  text-align: center;
+  max-width: 600px;
+}
+
+.footer {
+  background-color: #643c7f;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.about,
+.services,
+.testimonials,
+.contact {
+  padding: 4rem 10vw;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background-color: #e9ecef;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.testimonial {
+  max-width: 600px;
+  margin: 1.5rem auto;
+  font-style: italic;
+}
+.testimonial__author {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+.contact {
+  background-color: #f8f9fa;
+}
+.contact__form {
+  max-width: 500px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.contact__input, .contact__textarea {
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+.contact__button {
+  padding: 0.8rem;
+  background-color: #643c7f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+    flex-direction: column;
+    background-color: #643c7f;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 0.8rem;
+  }
+  #menu-toggle:checked + .header__menu-icon + .header__nav {
+    display: flex;
+  }
+  .header__menu-icon {
+    display: block;
+  }
+  .home {
+    height: 70vh;
+  }
+  .home__overlay {
+    padding: 1.5rem;
+  }
+}
+
+/*# sourceMappingURL=estilos.css.map */

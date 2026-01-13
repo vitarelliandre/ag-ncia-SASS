@@ -1,0 +1,17 @@
+@use 'variaveis';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: variaveis.$fonte-padrao;
+  color: variaveis.$texto-principal;
+  line-height: 1.6;
+}
